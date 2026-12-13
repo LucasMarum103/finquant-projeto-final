@@ -1,4 +1,4 @@
-## finquant-projeto-final FEA-DEV
+# Projeto Final - FinQuant FEA.dev
 Projeto final da capacitação em Finanças Quantitativas da FEA.dev
 
 ### Membros
